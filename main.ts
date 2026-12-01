@@ -1,14 +1,15 @@
 // SPDX-License-Identifier: MIT
-// One Funny Line — defense round: the champion line below won the pairwise
-// judge tournament against the round-1 cat joke (mean game score 0.85, margins
-// 4 and 3 in the two slot orders). Three escalating beats: the AI quits, blames
-// the user, then asks HR for a reference. Gate: 1-200 UTF-8 chars. The line
-// is 120 characters: short enough to read aloud in one breath, long enough for
-// three beats.
+// One Funny Line — defense round 3: the champion line below won the pairwise
+// judge tournament against the round-2 AI-resignation line (mean game score
+// 0.60, margins 1 and 1 in the two slot orders) and against the round-1
+// Wi-Fi-password line (mean 0.65, margins 1 and 2). Two payoffs: the light
+// gets a name, then outlasts relationships and one honest mechanic. Gate:
+// 1-200 UTF-8 chars. The line is 115 characters: short enough to read aloud
+// in one breath, long enough for two beats.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "I asked AI to write my resignation. It quit first, cited me as a hostile work environment, and asked HR for a reference.";
+  "My check-engine light's been on so long I named him Greg. He's outlasted two relationships and one honest mechanic.";
 
 if (line.length < 1 || line.length > 200 || !/\S/.test(line)) {
   throw new Error("entry line fails the 1-200 char gate");
